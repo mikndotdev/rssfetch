@@ -1,7 +1,10 @@
 import { Elysia, t } from 'elysia';
+import { cors } from '@elysiajs/cors'
 import { XMLParser } from 'fast-xml-parser';
 
 const app = new Elysia()
+
+app.use(cors());
 
 interface RSSItem {
     title: string;
