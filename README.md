@@ -20,6 +20,9 @@ A free instance is hosted at: [rssfetch.vercel.app](https://rssfetch.vercel.app)
 - This project can also be deployed to Cloudflare Workers, but requires some manual setup.
 - Follow the instructions in the [Elysia Cloudflare Workers documentation](https://elysiajs.com/integrations/cloudflare-worker.html).
 
+### Docker
+- Docker images are available on [GHCR](https://github.com/mikndotdev/rssfetch/pkgs/container/rssfetch).
+
 ## Manual Setup
 
 1. Install dependencies:

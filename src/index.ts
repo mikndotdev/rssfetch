@@ -1,4 +1,4 @@
-import { Elysia, t } from 'elysia';
+import {Elysia, redirect, t} from 'elysia';
 import { cors } from '@elysiajs/cors'
 import { XMLParser } from 'fast-xml-parser';
 
@@ -26,6 +26,11 @@ interface RSSFeed {
         channel: RSSChannel;
     };
 }
+
+app.onError(({ code, error }) => {
+    if (code === 'VALIDATION')
+        return redirect("https://docs.mikn.dev/solutions/developers/rssfetch/")
+})
 
 app.get('/', async ({ query, set }) => {
     try {
